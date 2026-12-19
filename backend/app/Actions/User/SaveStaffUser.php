@@ -86,6 +86,13 @@ class SaveStaffUser
         });
     }
 
+    /**
+     * Compte les administrateurs actifs du transporteur en verrouillant leurs lignes,
+     * pour que deux rétrogradations simultanées ne retirent pas le dernier administrateur.
+     *
+     * PostgreSQL refuse FOR UPDATE avec un COUNT(*) : on verrouille donc les lignes
+     * en lisant leurs identifiants, puis on les compte côté PHP.
+     */
     private function activeAdminCount(User $user): int
     {
         return User::query()
@@ -93,6 +100,7 @@ class SaveStaffUser
             ->where('is_active', true)
             ->role(UserRole::CompanyAdmin->value)
             ->lockForUpdate()
+            ->pluck('id')
             ->count();
     }
 }
