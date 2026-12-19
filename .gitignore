@@ -1,0 +1,6 @@
+# Documents internes du projet : jamais publiés (dépôt public).
+*.docx
+*.pdf
+
+# Base SQLite créée par erreur à la racine du backend.
+/backend/transport_gabon
