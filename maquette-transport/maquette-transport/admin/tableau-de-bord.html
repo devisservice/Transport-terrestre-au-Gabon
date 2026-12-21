@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tableau de bord · TransGabon</title><link rel="stylesheet" href="../assets/css/style.css"></head>
+<body><div class="banner">Maquette · données fictives · <a href="../index.html">Plan de la maquette</a></div>
+<div class="app"><aside class="side"><a class="logo" href="tableau-de-bord.html" style="padding:0"><i>🚌</i>TransGabon</a><small>Gestion</small><a class="on" href="tableau-de-bord.html">📊 Tableau de bord</a><a class="" href="reservations.html">🎫 Réservations et billets</a><a class="" href="departs.html">🗓️ Destinations et départs</a><a class="" href="ventes.html">💳 Ventes et paiements</a><a class="" href="vehicules.html">🚌 Véhicules</a><a class="" href="clients.html">👥 Clients</a><a class="" href="agences.html">🏢 Agences et rapports</a>
+<div class="org"><b>Compagnie exemple A</b><br>Agence : Libreville (siège)<br><a href="connexion.html" style="color:var(--accent);padding:0">Se déconnecter</a></div></aside>
+<main class="main"><header><h1>Tableau de bord</h1><div><a class="btn small" href="reservations.html">Nouvelle réservation</a></div></header>
+<div class="grid g4" style="margin-bottom:18px">
+<div class="card kpi"><div class="muted">Ventes du jour</div><div class="n">1 245 000</div><div class="d">FCFA · +8 % vs hier</div></div>
+<div class="card kpi"><div class="muted">Réservations du jour</div><div class="n">84</div><div class="d">+12 depuis ce matin</div></div>
+<div class="card kpi"><div class="muted">Taux de remplissage</div><div class="n">76 %</div><div class="d">12 départs aujourd'hui</div></div>
+<div class="card kpi"><div class="muted">Paiements en attente</div><div class="n">7</div><div class="d" style="color:var(--warn)">à vérifier</div></div></div>
+<div class="grid" style="grid-template-columns:1.4fr 1fr;gap:16px;margin-bottom:18px">
+<div class="card"><h3>Ventes des 7 derniers jours</h3><div class="bars-wrap"><div class="bars"><div style="height:55%"><span>Lun</span></div><div style="height:70%"><span>Mar</span></div><div style="height:48%"><span>Mer</span></div><div style="height:82%"><span>Jeu</span></div><div style="height:100%"><span>Ven</span></div><div style="height:90%"><span>Sam</span></div><div style="height:65%"><span>Dim</span></div></div></div></div>
+<div class="card"><h3>Alertes</h3><p><span class="badge ko">Complet</span> Libreville → Oyem, 21:00</p><p><span class="badge wait">Attente</span> 7 paiements Mobile Money non confirmés</p><p><span class="badge info">Info</span> Véhicule GA-482-AB : révision dans 5 jours</p></div></div>
+<h3>Prochains départs</h3><div class="tablewrap"><table><thead><tr><th>Heure</th><th>Trajet</th><th>Véhicule</th><th>Remplissage</th><th>Statut</th></tr></thead><tbody>
+<tr><td>12:00</td><td>Libreville → Oyem</td><td>GA-482-AB</td><td>31 / 50</td><td><span class="badge ok">À l'heure</span></td></tr>
+<tr><td>13:30</td><td>Libreville → Lambaréné</td><td>GA-117-CD</td><td>22 / 30</td><td><span class="badge ok">À l'heure</span></td></tr>
+<tr><td>15:00</td><td>Libreville → Franceville</td><td>GA-903-EF</td><td>44 / 50</td><td><span class="badge wait">Retard 20 min</span></td></tr>
+<tr><td>21:00</td><td>Libreville → Oyem</td><td>GA-221-GH</td><td>50 / 50</td><td><span class="badge ko">Complet</span></td></tr></tbody></table></div></main></div>
+<script src="../assets/js/app.js"></script></body></html>

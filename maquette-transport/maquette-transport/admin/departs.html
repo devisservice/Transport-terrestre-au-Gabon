@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Destinations et départs · TransGabon</title><link rel="stylesheet" href="../assets/css/style.css"></head>
+<body><div class="banner">Maquette · données fictives · <a href="../index.html">Plan de la maquette</a></div>
+<div class="app"><aside class="side"><a class="logo" href="tableau-de-bord.html" style="padding:0"><i>🚌</i>TransGabon</a><small>Gestion</small><a class="" href="tableau-de-bord.html">📊 Tableau de bord</a><a class="" href="reservations.html">🎫 Réservations et billets</a><a class="on" href="departs.html">🗓️ Destinations et départs</a><a class="" href="ventes.html">💳 Ventes et paiements</a><a class="" href="vehicules.html">🚌 Véhicules</a><a class="" href="clients.html">👥 Clients</a><a class="" href="agences.html">🏢 Agences et rapports</a>
+<div class="org"><b>Compagnie exemple A</b><br>Agence : Libreville (siège)<br><a href="connexion.html" style="color:var(--accent);padding:0">Se déconnecter</a></div></aside>
+<main class="main"><header><h1>Destinations et départs</h1><div></div></header>
+<div class="two" style="grid-template-columns:1fr 2fr;gap:18px"><div class="card"><h3>Ajouter un départ</h3>
+<div style="margin-bottom:10px"><label>Départ</label><select><option>Libreville</option><option>Oyem</option><option>Lambaréné</option><option>Mouila</option><option>Franceville</option><option>Koulamoutou</option><option>Tchibanga</option></select></div><div style="margin-bottom:10px"><label>Arrivée</label><select><option>Oyem</option><option>Libreville</option><option>Oyem</option><option>Lambaréné</option><option>Mouila</option><option>Franceville</option><option>Koulamoutou</option><option>Tchibanga</option></select></div>
+<div class="form-row" style="grid-template-columns:1fr 1fr"><div><label>Date</label><input type="date" value="2026-12-14"></div><div><label>Heure</label><input type="time" value="06:00"></div></div>
+<div class="form-row" style="grid-template-columns:1fr 1fr"><div><label>Tarif (FCFA)</label><input value="15000"></div><div><label>Places</label><input value="50"></div></div>
+<div style="margin-bottom:12px"><label>Véhicule</label><select><option>GA-482-AB · Bus 50 places</option><option>GA-117-CD · Minibus 30 places</option></select></div>
+<a class="btn block" href="#">Enregistrer le départ</a></div>
+<div><div class="tablewrap"><table><thead><tr><th>Trajet</th><th>Horaire</th><th>Tarif</th><th>Fréquence</th><th>Statut</th><th></th></tr></thead><tbody>
+<tr><td>Libreville → Oyem</td><td>06:00 · 12:00 · 21:00</td><td>15 000</td><td>Quotidien</td><td><span class="badge ok">Actif</span></td><td><a class="btn small ghost" href="#">Modifier</a></td></tr>
+<tr><td>Libreville → Lambaréné</td><td>07:00 · 13:30 · 17:00</td><td>8 000</td><td>Quotidien</td><td><span class="badge ok">Actif</span></td><td><a class="btn small ghost" href="#">Modifier</a></td></tr>
+<tr><td>Libreville → Franceville</td><td>06:00 · 15:00</td><td>30 000</td><td>Quotidien</td><td><span class="badge ok">Actif</span></td><td><a class="btn small ghost" href="#">Modifier</a></td></tr>
+<tr><td>Libreville → Mouila</td><td>09:00 · 14:00</td><td>18 000</td><td>Lun · Mer · Ven</td><td><span class="badge wait">Suspendu</span></td><td><a class="btn small ghost" href="#">Modifier</a></td></tr></tbody></table></div></div></div></main></div>
+<script src="../assets/js/app.js"></script></body></html>

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Réservations et billets · TransGabon</title><link rel="stylesheet" href="../assets/css/style.css"></head>
+<body><div class="banner">Maquette · données fictives · <a href="../index.html">Plan de la maquette</a></div>
+<div class="app"><aside class="side"><a class="logo" href="tableau-de-bord.html" style="padding:0"><i>🚌</i>TransGabon</a><small>Gestion</small><a class="" href="tableau-de-bord.html">📊 Tableau de bord</a><a class="on" href="reservations.html">🎫 Réservations et billets</a><a class="" href="departs.html">🗓️ Destinations et départs</a><a class="" href="ventes.html">💳 Ventes et paiements</a><a class="" href="vehicules.html">🚌 Véhicules</a><a class="" href="clients.html">👥 Clients</a><a class="" href="agences.html">🏢 Agences et rapports</a>
+<div class="org"><b>Compagnie exemple A</b><br>Agence : Libreville (siège)<br><a href="connexion.html" style="color:var(--accent);padding:0">Se déconnecter</a></div></aside>
+<main class="main"><header><h1>Réservations et billets</h1><div><a class="btn small" href="#">+ Nouvelle réservation</a> <a class="btn small ghost" href="#">Scanner un billet</a></div></header>
+<div class="tools"><input id="filter" placeholder="Rechercher un client, un trajet, un n° de billet…"><select><option>Tous les statuts</option><option>Confirmée</option><option>En attente</option><option>Annulée</option></select><select><option>Toutes les agences</option><option>Libreville</option><option>Oyem</option></select></div>
+<div class="tablewrap"><table><thead><tr><th>N° billet</th><th>Client</th><th>Trajet</th><th>Départ</th><th>Siège</th><th>Montant</th><th>Statut</th><th></th></tr></thead><tbody>
+<tr><td>GAB-000123</td><td>Prénom NOM</td><td>Libreville → Oyem</td><td>12/12 · 06:00</td><td>12</td><td>15 500</td><td><span class="badge ok">Confirmée</span></td><td><a class="btn small ghost" href="#">Voir</a></td></tr>
+<tr><td>GAB-000124</td><td>Client Exemple 2</td><td>Libreville → Lambaréné</td><td>12/12 · 13:30</td><td>4</td><td>8 500</td><td><span class="badge ok">Confirmée</span></td><td><a class="btn small ghost" href="#">Voir</a></td></tr>
+<tr><td>GAB-000125</td><td>Client Exemple 3</td><td>Libreville → Franceville</td><td>12/12 · 15:00</td><td>21</td><td>30 500</td><td><span class="badge wait">En attente de paiement</span></td><td><a class="btn small ghost" href="#">Voir</a></td></tr>
+<tr><td>GAB-000126</td><td>Client Exemple 4</td><td>Libreville → Oyem</td><td>13/12 · 08:30</td><td>9</td><td>18 500</td><td><span class="badge ko">Annulée</span></td><td><a class="btn small ghost" href="#">Voir</a></td></tr>
+<tr><td>GAB-000127</td><td>Client Exemple 5</td><td>Libreville → Mouila</td><td>13/12 · 09:00</td><td>17</td><td>18 500</td><td><span class="badge ok">Confirmée</span></td><td><a class="btn small ghost" href="#">Voir</a></td></tr></tbody></table></div></main></div>
+<script src="../assets/js/app.js"></script></body></html>
